@@ -1,0 +1,14 @@
+{
+  "name": "cloud-storage-app",
+  "version": "1.0.0",
+  "description": "A simple cloud storage application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cloud", "storage"],
+  "author": "",
+  "license": "MIT"
+}
+
