@@ -2,6 +2,13 @@
 
 A simple web application for managing cloud storage.
 
+## Features
+
+- User authentication
+- File upload and management
+- RESTful API
+- Cloud storage integration
+
 ## Installation
 
 ```bash
@@ -12,5 +19,11 @@ npm install
 
 ```bash
 npm start
+```
+
+## Testing
+
+```bash
+npm test
 ```
 
