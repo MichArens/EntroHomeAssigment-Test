@@ -1,0 +1,11 @@
+region: us-west-2
+
+credentials:
+  aws_session_token: FwoGZXIvYXdzEDoaDH3zKpR8mNqT6vX9yB2eF5hK1nM4qR7uW0zA3cE6gI8jL2oP5rS8tU1vX4wY7zA3bC6dF9eG2hJ5kL8mN1oP4qR7sT0uV3wX6yZ9aB2cD5eF8gH1iJ4kL7mN0oP3qR6sT9uV2wX5yZ8aB1cD4eF7gH0iJ3k
+
+endpoints:
+  s3: https://s3.us-west-2.amazonaws.com
+  dynamodb: https://dynamodb.us-west-2.amazonaws.com
+
+timeout: 5000
+
