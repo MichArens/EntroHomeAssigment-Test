@@ -1,0 +1,25 @@
+production:
+  region: us-west-2
+  
+  # Cloud provider credentials
+  credentials:
+    access_key: AKIAI44QH8DHBPRODKEY
+    aws_secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYzP9uT2sV8
+  
+  resources:
+    vpc_id: vpc-0123456789abcdef0
+    subnet_ids:
+      - subnet-abc123
+      - subnet-def456
+    security_groups:
+      - sg-0a1b2c3d4e5f6
+  
+  scaling:
+    min_instances: 3
+    max_instances: 20
+    target_cpu: 75
+  
+  monitoring:
+    enabled: true
+    retention_days: 30
+
