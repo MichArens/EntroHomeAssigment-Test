@@ -1,0 +1,25 @@
+{
+  "provider": "aws",
+  "account": {
+    "aws_account_id": "294756831027",
+    "billingRegion": "us-east-1"
+  },
+  "costAlerts": {
+    "enabled": true,
+    "threshold": 1000,
+    "email": "billing@company.com"
+  },
+  "budgets": [
+    {
+      "name": "monthly-compute",
+      "limit": 5000,
+      "alertAt": 80
+    },
+    {
+      "name": "monthly-storage",
+      "limit": 2000,
+      "alertAt": 75
+    }
+  ]
+}
+
