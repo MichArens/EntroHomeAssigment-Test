@@ -1,0 +1,21 @@
+const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+const retry = async (fn, maxRetries = 3, delay = 1000) => {
+  let lastError;
+  
+  for (let i = 0; i < maxRetries; i++) {
+    try {
+      return await fn();
+    } catch (error) {
+      lastError = error;
+      if (i < maxRetries - 1) {
+        await sleep(delay * Math.pow(2, i));
+      }
+    }
+  }
+  
+  throw lastError;
+};
+
+module.exports = { retry, sleep };
+
